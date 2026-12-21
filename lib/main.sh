@@ -97,7 +97,7 @@ welcome() {
   output ""
   output "Copyright (C) 2018 - 2024, Vilhelm Prytz, <vilhelm@prytznet.se>"
   output "Copyright (C) 2022 - 2026, ForestRacks, <contact+oss@forestracks.com>"
-  output "https://github.com/ForestRacks/PteroInstaller"
+  output "https://github.com/PGGCorp/PteroInstaller"
   output ""
   output "This script is not associated with the official Pterodactyl Project."
   output ""

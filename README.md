@@ -19,7 +19,7 @@ Here is a [YouTube Video](https://www.youtube.com/watch?v=E8UJhyUFoHM) that illu
 1) If you receive a mysql connection error, you may have run the installer multiple times – in this case, the best solution is to reinstall your operating system and run the install script again.
 2) If you encounter Let's Encrypt SSL generation errors, it could be because you're using an IP address instead of a domain or because the FQDN you're trying to generate an SSL for doesn't have an A-Record pointing to your machine IP.
 3) Check the Pterodactyl logs and review the official [Pterodactyl Troubleshooting Guide](https://pterodactyl.io/panel/1.0/troubleshooting.html)
-4) If you're still unable to resolve the problem, please open an issue on the [PteroInstaller GitHub repository](https://github.com/ForestRacks/PteroInstaller) and share any relevant logs.
+4) If you're still unable to resolve the problem, please open an issue on the [PteroInstaller GitHub repository](https://github.com/PGGCorp/PteroInstaller) and share any relevant logs.
 
 ## Compatible Operating Systems:
 | Operating System | Version | Supported          | PHP Version |
